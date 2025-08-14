@@ -1,0 +1,53 @@
+/* Parallax Image Background */
+.pimg {
+    background-image: url('image3.jpeg');
+    /* Replace with your image */
+    min-height: 600px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+
+/* Text in the middle of image */
+.ptext {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    font-size: 27px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+/* Optional border background for text */
+.border {
+    background-color: #111;
+    color: #fff;
+    padding: 20px;
+}
+
+/* Transparent text background */
+.trans {
+    background-color: transparent;
+}
+
+/* Section Styling */
+.section {
+    text-align: center;
+    padding: 50px 80px;
+}
+
+.section-dark {
+    background-color: #282e34;
+    color: #ddd;
+}
+
+/* Make parallax scroll normally on mobile */
+@media (max-width: 568px) {
+    .pimg {
+        background-attachment: scroll;
+    }
+}
